@@ -55,7 +55,8 @@
   font-size: 2rem;
   font-weight: var(--font-weight-semibold);
   line-height: 1.15;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .course-image {
@@ -137,7 +138,7 @@
 }
 
 .course-evaluation tbody th {
-  width: 11rem;
+  width: 14rem;
   color: var(--color-text-primary);
   font-weight: var(--font-weight-semibold);
 }
@@ -185,6 +186,15 @@
   color: var(--color-primary);
 }
 
+.course-schedule td.tutorial-session {
+  color: var(--color-text-primary);
+  font-weight: normal;
+}
+
+.course-schedule .tutorial-notice {
+  color: #a0a0a0;
+}
+
 .course-schedule tbody tr.reading-week th,
 .course-schedule tbody tr.reading-week td,
 .course-schedule td.no-class {
@@ -200,8 +210,7 @@
   text-align: center;
 }
 
-.course-schedule tbody tr:nth-child(4n + 1),
-.course-schedule tbody tr:nth-child(4n + 2) {
+.course-schedule tbody tr.highlight-week {
   background: var(--color-surface);
 }
 

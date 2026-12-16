@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="" id="courseDescription">
+    <title>Course | Jing Ren</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../course.css">
+</head>
+<body class="course-site">
+    <header class="course-header">
+        <div class="course-wrap">
+            <div class="course-header-layout">
+                <div>
+                    <p class="course-kicker"><span data-course-code></span> <span aria-hidden="true">·</span> <span data-course-term></span> <span data-course-year></span></p>
+                    <h1 data-course-name></h1>
+                    <dl class="course-facts">
+                        <div><dt>Instructor</dt><dd data-course-instructor></dd></div>
+                        <div><dt>When</dt><dd data-course-time></dd></div>
+                        <div><dt>Office hours</dt><dd>Friday, 4:00–5:00 p.m.</dd></div>
+                        <div><dt>Where</dt><dd data-course-location></dd></div>
+                    </dl>
+                </div>
+                <img class="course-image" data-course-image alt="">
+            </div>
+        </div>
+    </header>
+
+    <main class="course-wrap course-main">
+        <section class="course-section" id="overview" hidden>
+            <h2>Overview</h2>
+            <p>Computational fabrication connects digital design to physical making by translating geometric models into objects that can be produced with machines and materials. This course introduces computational methods for designing fabrication processes, with an emphasis on geometry, material behavior, and the constraints of real-world production. Students will explore how algorithms can guide cutting, folding, joining, knitting, and other forms of making while learning to reason about the relationship between a digital representation and a physical result.</p>
+            <p class="note-paragraph">
+                <strong class="note-label">Note:</strong>
+                Logistics (coursework, lecture notes etc.) on
+                <a href="https://piazza.com/class/your-course-id" target="_blank" rel="noopener noreferrer">Piazza</a>
+            </p>
+        </section>
+
+        <section class="course-section" id="evaluation">
+            <h2>Evaluation</h2>
+            <div class="course-evaluation-wrap">
+                <table class="course-evaluation">
+                    <thead><tr><th scope="col">Component</th><th scope="col">Description</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Project (50%)</th><td>A fabrication-related research project.<br>(10% proposal report, 15% final report, 10% final presentation, 15% implementation)</td></tr>
+                        <tr><th scope="row">Paper presentation (20%)</th><td>A 10–15-minute presentation followed by a 10-minute Q&amp;A session.</td></tr>
+                        <tr><th scope="row">Fabrication (15%)</th><td>Fabricate an object.</td></tr>
+                        <tr><th scope="row">Participation (15%)</th><td>Contribute to discussions during lectures and Q&amp;A sessions.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="course-section" id="schedule">
+            <h2>Schedule (tentative)</h2>
+            <div class="course-schedule-wrap">
+                <table class="course-schedule">
+                    <thead><tr><th scope="col">Week</th><th scope="col">Date</th><th scope="col">Topic</th><th scope="col">Notes</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">0</th><td>Thu, Jan 07</td><td>Introduction to computational fabrication</td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">1</th><td>Tue, Jan 12</td><td>3D scanning (part 1: introduction + scan registration)</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Jan 14</td><td>3D scanning (part 2: surface reconstruction + postprocessing)</td><td></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">2</th><td>Tue, Jan 19</td><td>Surface curvatures; Laplacian; curvatures from fabrication</td><td></td></tr>
+                        <tr><td>Thu, Jan 21</td><td><span class="workshop-label">Workshop 01: origami (paper folding)</span></td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">3</th><td>Tue, Jan 26</td><td>Surface parameterization overview; Tutte embedding</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Jan 28</td><td><span class="workshop-label">Workshop 02: kirigami (paper cutting)</span></td><td></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">4</th><td>Tue, Feb 2</td><td>Conformal parameterization; auxetic materials; inflatables</td><td></td></tr>
+                        <tr><td>Thu, Feb 4</td><td><span class="workshop-label">Workshop 03: textile-based craft techniques</span></td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">5</th><td>Tue, Feb 9</td><td>Isometric parameterization; mesh unfolding, sewing pattern design</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Feb 11</td><td><span class="workshop-label">Workshop 04: yarn/thread-based craft techniques</span></td><td><span class="note-label">Deadline:</span> proposal report</td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">6</th><td>Tue, Feb 16</td><td>Chebyshev nets and Chebyshev parameterization</td><td></td></tr>
+                        <tr><td>Thu, Feb 18</td><td><span class="note-label">Student demo: &quot;bring your bunny&quot;</span></td><td><span class="note-label">Deadline:</span> fabrication report</td></tr>
+                        <tr class="highlight-week reading-week"><th scope="rowgroup" rowspan="2">7</th><td class="no-class">Tue, Feb 23</td><td class="tutorial-session" colspan="2"><span class="tutorial-notice">(No class; watch online tutorial)</span><br><a href="https://www.youtube.com/watch?v=vfY4PnlgSI0&amp;list=PLgJ6YIWoyXFgnby9SpjPJAd9LRv3DwH79&amp;index=3" target="_blank" rel="noopener noreferrer">&quot;Computational knitting&quot;</a> by <a href="https://bentodjones.com/" target="_blank" rel="noopener noreferrer">Dr. Ben Jones</a>, <a href="https://cs-people.bu.edu/edchien/" target="_blank" rel="noopener noreferrer">Prof. Edward Chien</a>, <a href="https://jlin98.github.io/" target="_blank" rel="noopener noreferrer">Prof. Jenny Han Lin</a></td></tr>
+                        <tr class="highlight-week reading-week"><td class="no-class">Thu, Feb 25</td><td class="tutorial-session" colspan="2"><span class="tutorial-notice">(No class; watch online tutorial)</span><br><a href="https://www.youtube.com/watch?v=g7c7B-FeFrU&amp;list=PLgJ6YIWoyXFgnby9SpjPJAd9LRv3DwH79&amp;index=5" target="_blank" rel="noopener noreferrer">&quot;Computational design of metamaterials&quot;</a> by <a href="https://tangpengbin.github.io/" target="_blank" rel="noopener noreferrer">Dr. Pengbin Tang</a></td></tr>
+                        <tr class="reading-week"><th scope="rowgroup" rowspan="2">8</th><td>Tue, Mar 2</td><td>(No class; reading week)</td><td></td></tr>
+                        <tr class="reading-week"><td>Thu, Mar 4</td><td>(No class; reading week)</td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">9</th><td>Tue, Mar 9</td><td>Mesh deformation; computational smocking</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Mar 11</td><td><span class="note-label">Student paper presentations</span></td><td></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">10</th><td>Tue, Mar 16</td><td>Vector fields; seamless smocking; shrinking-thread embroidery</td><td></td></tr>
+                        <tr><td>Thu, Mar 18</td><td><span class="workshop-label">Workshop 05: puzzles</span></td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">11</th><td>Tue, Mar 23</td><td>Geodesics; heat equations on surfaces; crocheting</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Mar 25</td><td><span class="workshop-label">Workshop 06: assemblies</span></td><td></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">12</th><td>Tue, Mar 30</td><td>Transformations, forward and inverse kinematics</td><td></td></tr>
+                        <tr><td>Thu, Apr 1</td><td><span class="workshop-label">Workshop 07: manufacturing methods - part 1</span></td><td></td></tr>
+                        <tr class="highlight-week"><th scope="rowgroup" rowspan="2">13</th><td>Tue, Apr 6</td><td>Computational kirigami</td><td></td></tr>
+                        <tr class="highlight-week"><td>Thu, Apr 8</td><td><span class="workshop-label">Workshop 08: manufacturing methods - part 2</span></td><td></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">14</th><td>Tue, Apr 13</td><td><span class="note-label">Student final project presentations</span></td><td></td></tr>
+                        <tr><td>Thu, Apr 15</td><td></td><td><span class="note-label">Deadline:</span> final report</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="course-footer">
+        <div class="course-wrap">
+            <a href="/">Back to Jing Ren's webpage</a>
+        </div>
+    </footer>
+    <script type="module" src="../course.js"></script>
+</body>
+</html>

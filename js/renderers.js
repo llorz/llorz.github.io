@@ -259,7 +259,6 @@ export class Renderer {
         return `<a class="resource-link teaching-year-button" href="${courseUrl}" aria-label="${version.label || `Open ${year} course website`}">${year}</a>`;
       }).join('');
       const instructor = this.renderTeachingPerson(course.instructor, course.instructor_url);
-      const teachingAssistant = this.renderTeachingPerson(course.ta, course.ta_url);
 
       return `
         <article class="publication teaching-course">
@@ -267,7 +266,6 @@ export class Renderer {
             <h3 class="publication-title">${course.title}</h3>
             <div class="teaching-instructors">
               <span><strong>Instructor:</strong> ${instructor}</span>
-              <span><strong>TA:</strong> ${teachingAssistant}</span>
             </div>
             <div class="teaching-schedule">
               <span><strong>When:</strong> (${course.term || 'Term'}) ${course.time || 'To be announced'}</span>
